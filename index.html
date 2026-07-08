@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guidev-kanban</title>
+    <link rel="icon" href="guidev-favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="kanban.css">
+</head>
+<body>
+
+    <div class="kanban">
+        <div class="coluna" id="afazer">
+            <header class="titulo"> 
+                <h1 class="titulos">A fazer</h1>
+                <div class="dafazer">
+                    <textarea rows="2" cols="35" id="addfazer" name="addfazer" type="text" placeholder="Nova tarefa..."></textarea> 
+                    <button id="btnAdicionar">Adicionar</button>
+                </div>
+                    
+            </header>
+            <div class="tarefas"></div>
+        </div>
+
+        <div class="coluna" id="fazendo">
+            <header class="titulo">
+                <h1 class="titulos">Fazendo</h1>
+            </header>
+            <div class="tarefas"></div>
+        </div>
+
+        <div class="coluna" id="concluido">
+            <header class="titulo">
+                <h1 class="titulos">Concluido</h1>
+            </header>
+            <div class="tarefas"></div>
+        </div>
+    </div>    
+    
+
+    <script src="kanban.js"></script>
+</body>
+</html>

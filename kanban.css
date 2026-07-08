@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.kanban{
+    display: flex;
+    gap: 20px;
+
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    width: 100vw;
+}
+.coluna{
+    border: 3px solid #d8125b;
+
+    width: 600px;
+    height: 800px;
+}
+.titulo{
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid #d8125b;
+
+    align-items: center;
+    justify-content: center;
+}
+
+#addfazer{
+    border-radius: 12px;
+}
+
+.titulos{
+    color: #2c2e39;
+}
+
+.dafazer{
+    display: flex;
+    gap: 30px;
+
+    height: fit-content;
+
+    align-items: center;
+    justify-content: center;
+}
+
+#btnAdicionar{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    height: 30px;
+
+    background-color: #d8125b;
+    color: white;
+
+    border-radius: 20px;
+
+    padding: 12px;
+
+    font-weight: bold;
+}
+
+#btnAdicionar:hover{
+    transition: .2s;
+    transform: scale(1.1);
+
+    cursor: pointer;
+}
+
+.btnEx{
+    background-color: #2c2e39;
+
+    color: white;
+
+    padding-left: 5px;
+    padding-right: 5px;
+
+    border-radius: 6px;
+
+    border: none;
+}
+
+.btnEx:hover{
+    cursor: pointer;
+}
+
+.btnFa{
+    background-color: #d8125b;
+
+    color: white;
+
+    padding-left: 5px;
+    padding-right: 5px;
+
+    border-radius: 6px;
+
+    border: none;
+}
+
+.btnFa{
+    cursor: pointer;
+}
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.acoes{
+    display: flex;
+    gap: 10px;
+}
+
+.texto{
+    color: #2c2e39;
+}
+
+.btncon{
+    background-color: #d8125b;
+
+    padding-left: 5px;
+    padding-right: 5px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    color: white;
+}
+
+.btncon:hover{
+    cursor: pointer;
+}
